@@ -3,3 +3,4 @@ pandas
 plotly
 PyPDF2
 scikit-learn
+pypdf
